@@ -1,7 +1,10 @@
+/* TEMPLATE ORIGINALLY CREATED BY EGGRAMEN (https://eggramen.neocities.org) */
+/* EDITED BY bloxy97 (https://bloxy97.nekoweb.org) */
+
 body {
   font-family: "Open Sans", sans-serif;
   font-size: 15px;
-  background: #031200 url("/wiki/img/starbo.png") repeat; /*Replace with your own background*/
+  background: #031200 url("/wiki/img/starbo.png") repeat;
 	color: #101000;
   cursor: url('/misc/star.gif'), auto;
 }

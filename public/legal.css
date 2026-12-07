@@ -1,0 +1,22 @@
+body {
+    background: url("./images/brick.png");
+    font-family: MS PGothic, MS UI Gothic, Mona;
+
+}
+.main {
+    padding: 16px;
+    border: 1px outset #FFF;
+    outline: 1px inset #FFF; 
+    outline-offset: -6px;
+    background: #EFEFEF;
+    margin-top: 15px !important;
+    margin-bottom: 15px !important;
+    color: black;
+    width: min-content;
+    align-content: center;
+    margin: auto;
+    padding: 15px;
+}
+.main img {
+    border: 2px inset #FFF;
+}

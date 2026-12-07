@@ -1,0 +1,91 @@
+
+        .blog-list {
+            float: left;
+            padding: 5px;
+            border: 1px solid black;
+            height: 300px;
+            width: 200px;
+            overflow: scroll;
+        }
+        .blog-content {
+            width: 530px;
+            float: right;
+            margin-left: 8px;
+            overflow: scroll;
+            height: 492px;
+            display: block;
+            top: -5px;
+            position: relative;
+        }
+        .main-content {
+            display: block ruby;
+            padding-bottom: 0px;
+        }
+        .listes button {
+            border: none;
+            background: none;
+            font-family: inherit;
+            font-size: inherit;
+            line-height: inherit;
+            color: #FFF;
+        }
+
+        .category {
+            display: none;
+            overflow: hidden;
+        }
+        
+        #tags img {
+            padding-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        ul {
+            margin: 5px;
+        }
+
+        .footer {
+            margin-top: -9px;
+        }
+
+        .content-title {
+            font-size: 24px;
+            background-position-x: 10px;
+            background-position-y: 10px;
+            padding-left: 15px;
+            padding-top: 15px;
+        }
+        
+        .content-content {
+            padding-bottom: 15px;
+        }
+
+        br {
+         line-height: 10px;
+        }
+
+        .content-details {
+            position: relative;
+            top: -10px;
+        }
+
+        .content-details img {
+            position: relative;
+            top: 10px;
+        }
+            
+
+        hr {
+            margin-top: 0px;
+        }
+
+        .listes button::before {
+            content: url('/blogish/img/carb.png');
+            font-size: 16px;
+        }
+
+        .active::before {
+            content: url('/blogish/img/carbohydrate.png') !important;
+            font-size: 16px;
+        }
+    

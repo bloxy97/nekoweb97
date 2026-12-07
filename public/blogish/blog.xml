@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+
+<channel>
+  <title>blogxy</title>
+  <link>https://bloxy97.nekoweb.org/blog.html</link>
+  <description>...why?</description>
+  
+  <!-- and go up from there! -->
+
+  <item>
+    <title>Baby's First Blog</title>
+    <code>babysfirst</code>
+    <date>
+      <day>5</day>
+      <mon>12</mon>
+      <year>26</year>
+    </date>
+    <emote>roxendearing</emote>
+    <goreys>
+       <category>site</category>
+       <category>new</category>
+       <category>blog</category>
+    </goreys>
+    <link>https://bloxy97.nekoweb.org/home.html</link>
+    <description>
+    
+    This is new! Welcome to my new whatever!! i locked in for a bit and made a blog! prepare for shockingly not regular updates and a changelog and other crap! Speaking of..
+    &lt;ul&gt;
+      &lt;li&gt;I now have section for &lt;a href="./legal"&gt;legal matters&lt;/a&gt;.&lt;/li&gt;
+      &lt;li&gt;Added this page.&lt;/li&gt;
+      &lt;li&gt;404 page slightly changed.&lt;/li&gt;
+      &lt;li&gt;Some housecleaning on some fossils in this site.&lt;/li&gt;
+      &lt;li&gt;uh... i think that's it....&lt;/li&gt;
+    &lt;/ul&gt;
+    I'm gonna disappear for another three months now bybeybeybeybe!!!!
+    &lt;br&gt;
+    &lt;br&gt;
+    - 97
+    </description>
+  </item> 
+
+</channel>
+
+</rss>

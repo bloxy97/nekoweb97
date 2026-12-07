@@ -48,7 +48,7 @@ button {
 
 button::before {
     content: "▶";
-    font-size: 20px;
+    font-size: 16px;
 }
 
 .content {

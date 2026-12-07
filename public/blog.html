@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>no other place in the contiguous United States or other enviroments of the world.</title>
+    <!-- The style.css file allows you to- I don't even care anymore. Shut up. Shut the f -->
+    <link href="/flasher.css" rel="stylesheet" type="text/css" media="all">
+    <link href="/blogish/blog.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="icon" type="image/x-icon" href="/images/favicon.png">
+
+</head>
+
+<body>
+    <span id="top"></span>
+    <div class="wrapper">
+        <div class="sidebar">
+            <a href="/home" class="sidebar-image">
+            </a>
+            <p class="name">bloxy97.nekoweb.org</p>
+            <div class="box">
+                <div class="inner">
+                    <p>
+                        <a href="https://deltaruneboards.net/index.php?action=profile;u=48"><img src="./images/dumblogo.png"></a>
+                        <a href="https://napoleonite.space/bloxy97"><img src="./images/napologo.png"></a>
+                        <a href="https://bloxy97.sprout.spot"><img alt="sprout has horrible linking im sorry for this" src="./images/sproutlogo.png"></a>
+                        <a href="https://hjonk.me/@bloxy97"><img src="./images/hjonklogo.png"></a>
+                        <a href="/about.html?tabis=t3"><img src="./images/emaillogo.png"></a>
+                    </p>
+                    <p>
+                        <!-- FC2 Counter  Starts here -->
+                         <script language="javascript" type="text/javascript" src="//counter1.fc2.com/counter.php?id=40225590&main=1"></script><noscript><img src="//counter1.fc2.com/counter_img.php?id=40225590&main=1" /></noscript>
+                        <!-- FC2 Counter  Ends here -->
+                    </p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="inner">
+                    <div class="bar">
+                        <div class="link-title"><a href="./banner.html">Banneroom<img id="banner" src="./images/bannerlink.png"></a></div>
+                        <hr>
+                        <div class="link-title"><a href="./art.html">Art(s)<img id="art" src="./images/artlink.png"></a></div>
+                        <hr>
+                        <div class="link-title"><a href="./about.html">The Webmaster<img id="guy" src="./images/aboutlink.png"></a></div>
+                        <hr>
+                        <div class="link-title"><a href="./blog.html">Everything Roxy Knows<img id="guy" src="./images/bloglink.png"></a></div>
+                        <hr>
+                        <div class="link-title"><a href="./projects.html">Projects<img id="project" src="./images/prolink.png"></a></div>
+                        <hr>
+                        <div class="link-title"><a href="./aaring/">My webring!<img id="aa" src="./images/AAlink.png"></a></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-wrapper">
+            <div class="title">
+                
+                <div class="box">
+                    <div class="title-text">
+                                Write-typed stuffs
+                    </div>
+                    <div class="tabber">
+                        <button class="tab" onclick="openTab('t1')">Blog</button>
+                    </div>
+                </div>
+                <div class="main-content">
+                    <div id="t1" class="content" style="display: block; padding-top: 0;">
+                        <div class="blog-list">
+                            LATEST: <ul><span id="new"></span></ul>
+                            <div class="listes">
+                                <button id="balls" type="button" class="drop"><b>BLOGS</b></button>
+                                    <div class="category">
+                                        <ul id="blogs">
+
+                                        </ul>
+                                    </div><br>
+                                <button id="balls2" type="button" class="drop"><b>SITE THINGS</b></button>
+                                    <div class="category">
+                                        <ul id="site">
+
+                                        </ul>
+                                    </div><br>
+                                <button id="balls3" type="button" class="drop"><b>ESSAYS</b></button>
+                                    <div class="category">
+                                        <ul id="essays">
+
+                                        </ul>
+                                    </div><br>
+                                <button id="balls4" type="button" class="drop active"><b>ALL</b></button>
+                                    <div class="category" style="display: block;">
+                                        <ul id="all">
+
+                                        </ul>
+                                    </div>
+                            </div>
+                        </div>
+                        <div id="12" class="blog-content">
+                            
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="footer">
+                    With love, &lt;97&gt; 
+                    <a href="#top"><img src="images/back.gif"></a>
+                </div>
+            </div>
+            <script>
+            </script>
+
+            <script>
+            var coll = document.getElementsByClassName("drop");
+            var i;
+
+            for (i = 0; i < coll.length; i++) {
+            coll[i].addEventListener("click", function() {
+                this.classList.toggle("active");
+                var content = this.nextElementSibling;
+                if (content.style.display === "block") {
+                content.style.display = "none";
+                } else {
+                content.style.display = "block";
+                }
+            });
+            } 
+            </script>
+            <script type="text/javascript" src="./blogish/parsely.js"></script>
+            <script type="text/javascript" src="./js/tabber.js"></script>
+            <script type="text/javascript" src="./js/music.js"></script>
+            <script type="text/javascript" src="./js/sounds.js"></script>
+        </div>
+    </div>
+</body>
+</html>
